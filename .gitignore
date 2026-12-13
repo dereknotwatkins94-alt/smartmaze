@@ -1,0 +1,11 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+build/
+dist/
+high_scores.json
+custom_levels.json
