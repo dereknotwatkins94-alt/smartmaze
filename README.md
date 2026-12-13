@@ -1,6 +1,6 @@
 # Умный Лабиринт / Smart Maze 3
 
-**Developed by DV&Co and vduster**
+**Developed by DV&Co, dereknotwatkins94-alt and Marat-ctrl**
 
 Игра на Python 3.9+ и pygame 2.6.1. Код, комментарии и интерфейс на русском. Внешние изображения и музыка не требуются.
 
